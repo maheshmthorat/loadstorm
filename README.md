@@ -29,7 +29,19 @@ LoadStorm is designed to simulate high traffic scenarios on websites, allowing u
 
 ## Installation
 
-You can run it directly using npx:
+Install the project dependencies locally before running LoadStorm:
+
+```bash
+npm install
+```
+
+Then run LoadStorm directly from the repository:
+
+```bash
+node index.js --site=https://your-domain.com --requests=20 --concurrency=5 --detailed-log=true
+```
+
+If you prefer `npx` and have the package available, this also works:
 
 ```bash
 npx loadstorm --site=https://your-domain.com --requests=20 --concurrency=5 --detailed-log=true
@@ -39,8 +51,8 @@ npx loadstorm --site=https://your-domain.com --requests=20 --concurrency=5 --det
 
 LoadStorm can be run from the command line with various options.
 
-```cmd
-npx loadstorm --site=https://your-domain.com --requests=20 --concurrency=5 --detailed-log=true
+```bash
+node index.js --site=https://your-domain.com --requests=20 --concurrency=5 --detailed-log=true
 ```
 
 ### Options
@@ -89,40 +101,45 @@ npx loadstorm --site=https://your-domain.com --requests=20 --concurrency=5 --det
 
 ## Example Command
 
-```cmd
-npx loadstorm --site=https://your-domain.com --requests=50 --concurrency=10 --headers="{\"Authorization\":\"Bearer token\"}" --method=POST --payload="{\"key\":\"value\"}"
+```bash
+node index.js --site=https://your-domain.com --requests=50 --concurrency=10 --headers='{"Authorization":"Bearer token"}' --method=POST --payload='{"key":"value"}'
 ```
 
 ## Example Output
 
 ```plaintext
 Welcome to LoadStorm! Starting load testing...
-Running 20 requests with a concurrency level of 5...
-Progress: 100.00%
-Load test completed successfully!
+Running 50 requests with concurrency 10 for https://your-domain.com
 
+Load test completed successfully!
 📊 REPORT
-─────────────────────────┬──────────────────────────────────────────────────────
+───────────────────────┬──────────────────────────────────────────────────────
  Metric                │ Value
-─────────────────────────┼──────────────────────────────────────────────────────
+───────────────────────┼──────────────────────────────────────────────────────
  URL                   │ https://your-domain.com
- Number of Requests    │ 10
+ Number of Requests    │ 50
  Concurrency Level     │ 10
- Start Time            │ 26/6/2024, 2:57:30 pm
- End Time              │ 26/6/2024, 2:57:32 pm
- Total Time            │ 2.63 seconds
- Average Response Time │ 1.90 seconds
- 90th Percentile       │ 2023 ms
- 95th Percentile       │ 2040 ms
- 99th Percentile       │ 2071 ms
-─────────────────────────┼──────────────────────────────────────────────────────
- Internet Speed        │ Download Speed: 13.58 Mbps
-─────────────────────────┼──────────────────────────────────────────────────────
- System Details        | Hostname: Mahesh
-                       | Operating System: Windows_NT 10.0.22631
-                       | CPU Model: 12th Gen Intel(R) Core(TM) i3-12100
-                       | Memory: 7.72 GB
-─────────────────────────┴──────────────────────────────────────────────────────
+ Method                │ POST
+ Retries               │ 0
+ Retry Delay (ms)      │ 1000
+ Failed Requests       │ 0
+ Start Time            │ 5/27/2026, 3:45:12 PM
+ End Time              │ 5/27/2026, 3:45:15 PM
+ Total Time            │ 3.02 seconds
+ Average Response Time │ 0.071 seconds
+ 90th Percentile       │ 120 ms
+ 95th Percentile       │ 130 ms
+ 99th Percentile       │ 150 ms
+ Speed Report          │ Download Speed: 23.45 Mbps
+───────────────────────┼──────────────────────────────────────────────────────
+ System Details        │ Hostname: your-hostname | Operating System: ... | CPU Model: ... | Memory: ...
+───────────────────────┴──────────────────────────────────────────────────────
+REPORT_JSON_START
+{"url":"https://your-domain.com","requests":50,...}
+REPORT_JSON_END
+Thanks for using LoadStorm by Mahesh Thorat
+If you find LoadStorm useful, consider donating: https://buymeacoffee.com/maheshmthorat
+Saved report to reports/loadstorm-report-<timestamp>.json
 ```
 
 ## Donate
@@ -142,4 +159,4 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 
 Mahesh Thorat
 
-#### If you find LoadStorm useful, consider donating: https://pages.razorpay.com/maheshmthorat
+#### If you find LoadStorm useful, consider donating: https://buymeacoffee.com/maheshmthorat
