@@ -12,7 +12,7 @@ LoadStorm is a fast command-line tool for HTTP load testing. Fire concurrent req
 
 Try LoadStorm in your browser (no install):
 
-[![Open LoadStorm Playground](https://loadstorm.vercel.app)](https://loadstorm.vercel.app)
+[![Open LoadStorm Playground](https://img.shields.io/badge/Try%20Now-Playground-blueviolet?style=for-the-badge&logo=vercel&logoColor=white)](https://loadstorm.vercel.app)
 
 > Run stress tests right in your browser — perfect for demos and quick experiments.
 
@@ -246,6 +246,10 @@ node index.js --help
 ```
 
 ## Changelog
+
+### 3.1.1
+
+- Docs fix: replaced the broken playground image (it pointed at the HTML homepage instead of an image badge) with a working Shields badge. No code changes.
 
 ### 3.1.0
 

@@ -1,6 +1,6 @@
 {
   "name": "loadstorm",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "LoadStorm is a fast CLI load testing tool for HTTP endpoints: concurrent requests or duration-based runs, rich latency/status metrics, CSV/HTML/JSON reports, and CI-ready thresholds with exit codes.",
   "homepage": "https://loadstorm.vercel.app/",
   "repository": {
