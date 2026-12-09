@@ -1,31 +1,49 @@
 {
   "name": "loadstorm",
-  "version": "3.0.0",
+  "version": "3.1.0",
+  "description": "LoadStorm is a fast CLI load testing tool for HTTP endpoints: concurrent requests or duration-based runs, rich latency/status metrics, CSV/HTML/JSON reports, and CI-ready thresholds with exit codes.",
   "homepage": "https://loadstorm.vercel.app/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/maheshmthorat/loadstorm.git"
   },
-  "description": "LoadStorm is a simple CLI tool designed to test the load and performance of web pages by generating multiple requests concurrently. It helps developers and QA teams to analyze how their websites handle high traffic and identify potential performance bottlenecks.",
+  "bugs": {
+    "url": "https://github.com/maheshmthorat/loadstorm/issues"
+  },
+  "license": "MIT",
+  "author": "Mahesh Thorat",
   "main": "index.js",
+  "bin": {
+    "loadstorm": "index.js",
+    "loadtest": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "load testing",
     "performance testing",
     "website testing",
     "benchmarking",
-    "stress testing"
+    "stress testing",
+    "http",
+    "cli",
+    "latency",
+    "ci-cd",
+    "autocannon alternative"
   ],
-  "bin": {
-    "loadtest": "index.js"
+  "engines": {
+    "node": ">=18"
   },
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "test": "node --test"
   },
   "dependencies": {
     "axios": "^1.7.2",
     "chalk": "^5.3.0"
-  },
-  "author": "Mahesh Thorat",
-  "license": "MIT"
+  }
 }
