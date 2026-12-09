@@ -1,0 +1,24 @@
+{
+  "url": "https://google.com",
+  "requests": 10,
+  "concurrency": 2,
+  "method": "GET",
+  "retries": 0,
+  "retryDelayMs": 1000,
+  "detailedLog": false,
+  "speedTest": false,
+  "failedRequests": 0,
+  "completedRequests": 10,
+  "totalTimeSeconds": 4.68,
+  "averageTimeSeconds": 0.907,
+  "percentiles": {
+    "90": 970,
+    "95": 1050,
+    "99": 1050
+  },
+  "system": {
+    "environmentDetails": "Hostname: Creative_Skills | Operating System: Windows_NT 10.0.26200 | CPU Model: 12th Gen Intel(R) Core(TM) i3-12100 | Memory: 7.72 GB"
+  },
+  "speedReport": "Speed test disabled",
+  "timestamp": "2026-05-27T09:06:16.503Z"
+}

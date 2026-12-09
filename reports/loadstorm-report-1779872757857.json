@@ -1,0 +1,24 @@
+{
+  "url": "https://example.com",
+  "requests": 10,
+  "concurrency": 2,
+  "method": "GET",
+  "retries": 0,
+  "retryDelayMs": 1000,
+  "detailedLog": false,
+  "speedTest": false,
+  "failedRequests": 0,
+  "completedRequests": 10,
+  "totalTimeSeconds": 0.15,
+  "averageTimeSeconds": 0.025,
+  "percentiles": {
+    "90": 50,
+    "95": 96,
+    "99": 96
+  },
+  "system": {
+    "environmentDetails": "Hostname: Creative_Skills | Operating System: Windows_NT 10.0.26200 | CPU Model: 12th Gen Intel(R) Core(TM) i3-12100 | Memory: 7.72 GB"
+  },
+  "speedReport": "Speed test disabled",
+  "timestamp": "2026-05-27T09:05:58.012Z"
+}
